@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">BeeInHeaven</title>
+  <desc id="desc">Usměvavá včela sedí na květu, na nožkách nese zlatý pyl a za ní svítí slunce.</desc>
+  <circle cx="80" cy="80" r="77" fill="#fff2d4"/>
+  <g stroke="#c97e28" stroke-width="3" stroke-linecap="round">
+    <path d="M112 15v6m18 3-4 5m14 10-6 2m6 15-6-2M93 24l4 5" fill="none"/>
+    <circle cx="112" cy="44" r="17" fill="#f5bc50" stroke="none"/>
+  </g>
+  <g fill="none" stroke="#4d6140" stroke-width="4" stroke-linecap="round">
+    <path d="M79 116c7 14 8 24 8 32"/>
+    <path d="M85 138q10-17 29-15-9 17-29 15Z" fill="#79925c"/>
+    <path d="M85 143q-13-15-28-13 8 16 28 13Z" fill="#79925c"/>
+  </g>
+  <g fill="#f5a18b" stroke="#9a4e38" stroke-width="2.5">
+    <ellipse cx="80" cy="105" rx="10" ry="21"/>
+    <ellipse cx="80" cy="105" rx="10" ry="21" transform="rotate(60 80 105)"/>
+    <ellipse cx="80" cy="105" rx="10" ry="21" transform="rotate(-60 80 105)"/>
+    <circle cx="80" cy="105" r="10" fill="#ffd46d"/>
+  </g>
+  <g stroke="#594532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 63C51 55 38 42 46 33c8-9 24 6 31 26-7-21-4-36 6-36 11 0 10 23 2 39" fill="#f9fcf1"/>
+    <path d="M61 77q-8 11-4 17m15-11q-7 10 0 14m20-20 2 16" fill="none"/>
+    <ellipse cx="69" cy="74" rx="26" ry="16" transform="rotate(-12 69 74)" fill="#f7b83e"/>
+    <path d="M54 65q-2 13 7 21m5-25q-2 14 8 24" fill="none" stroke-width="5"/>
+    <path d="M88 53q-6-9-12-9m23 7q1-10 7-13" fill="none"/>
+    <circle cx="76" cy="44" r="2" fill="#594532"/>
+    <circle cx="106" cy="38" r="2" fill="#594532"/>
+    <circle cx="94" cy="67" r="18" fill="#ffd268"/>
+    <path d="M87 64q2-3 4 0m8 0q2-3 4 0m-12 7q4 6 9 0" fill="none" stroke-width="2"/>
+    <circle cx="83" cy="70" r="2.5" fill="#ee936a" stroke="none"/>
+    <circle cx="106" cy="70" r="2.5" fill="#ee936a" stroke="none"/>
+  </g>
+  <g fill="#f7b83e" stroke="#8a5727" stroke-width="1.8">
+    <ellipse cx="56" cy="94" rx="7" ry="5.5" transform="rotate(20 56 94)"/>
+    <ellipse cx="71" cy="95" rx="7" ry="5.5" transform="rotate(-17 71 95)"/>
+    <path d="M54 92h.5m4 3h.5m10-1h.5m4-2h.5" stroke-linecap="round"/>
+  </g>
+</svg>
