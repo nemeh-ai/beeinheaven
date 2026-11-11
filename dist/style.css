@@ -3,3 +3,5 @@
 @media(max-width:740px){.masthead nav{flex-wrap:wrap;gap:8px 16px}}
 .brand img{display:block;object-fit:cover;border-radius:10px;flex-shrink:0}.masthead{flex-wrap:wrap}
 .about{padding-block:48px;font-size:clamp(1rem,1.7vw,1.19rem);color:var(--muted)}.about p{max-width:72ch;margin:0 0 1em}.about p:last-child{margin-bottom:0}
+[hidden]{display:none!important}nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#935a16}.product{padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}.product:last-child{margin-bottom:0}.product p{margin:8px 0 0}.product strong{margin-left:24px;color:var(--ink)}main{min-height:55vh}
+.services{background:var(--paper);color:var(--ink)}.services .eyebrow,.services .step{color:#77501f}.services .service-grid article{border-color:var(--line)}.services .service-grid p{color:var(--muted)}
