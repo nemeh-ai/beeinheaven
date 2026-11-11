@@ -2,3 +2,4 @@
 
 @media(max-width:740px){.masthead nav{flex-wrap:wrap;gap:8px 16px}}
 .brand img{display:block;object-fit:cover;border-radius:10px;flex-shrink:0}.masthead{flex-wrap:wrap}
+.about{padding-block:48px;font-size:clamp(1rem,1.7vw,1.19rem);color:var(--muted)}.about p{max-width:72ch;margin:0 0 1em}.about p:last-child{margin-bottom:0}
