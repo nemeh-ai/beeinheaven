@@ -6,3 +6,4 @@
 [hidden]{display:none!important}nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#935a16}.product{padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}.product:last-child{margin-bottom:0}.product p{margin:8px 0 0}.product strong{margin-left:24px;color:var(--ink)}main{min-height:55vh}
 .services{background:var(--paper);color:var(--ink)}.services .eyebrow,.services .step{color:#77501f}.services .service-grid article{border-color:var(--line)}.services .service-grid p{color:var(--muted)}
 .services-intro{max-width:72ch;margin:28px 0 0;font-size:clamp(1rem,1.7vw,1.19rem);color:var(--muted)}
+.apiary-photo{grid-column:1/-1;margin:0}.apiary-photo img{display:block;width:100%;height:auto;border-radius:8px}.apiary-photo img[src="vcelnice-svratecka-hornatina.jpg"]{max-width:760px;margin-inline:auto}
