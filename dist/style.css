@@ -10,3 +10,4 @@
 .apiary-gallery{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.apiary-gallery figure{margin:0}.apiary-gallery img{display:block;width:100%;height:auto;border-radius:8px}.apiary-gallery figcaption{margin-top:12px;font-size:.9rem;color:var(--muted)}@media(max-width:740px){.apiary-gallery{grid-template-columns:1fr}}
 .apiary-photo img[src="vcely-pece-o-plod.jpg"]{max-width:760px;margin-inline:auto}.apiary-photo figcaption{max-width:760px;margin:12px auto 0;font-size:.9rem;color:var(--muted)}
 .brand img{width:240px;height:auto;object-fit:contain;border-radius:0}@media(max-width:740px){.brand img{width:210px}}
+.service-audience{margin-top:44px}.service-audience>h3{font-size:2rem}.service-audience>p{max-width:72ch;color:var(--muted);font-size:clamp(1rem,1.7vw,1.19rem)}.service-audience .service-grid{margin-top:24px}.service-grid h4{font:400 1.75rem/1.04 Georgia,serif;letter-spacing:-.025em;margin:0}
