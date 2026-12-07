@@ -15,8 +15,8 @@
     <a class="brand" href="#nahoru" aria-label="Bee In Heaven – úvod"><img src="logo-beeinheaven.png" width="240" height="160" alt="Bee In Heaven – včela se slunečním šestihranem"></a>
     <nav aria-label="Hlavní navigace">
       <a href="#o-nas">O nás</a>
-      <a href="#vcelnice">Včelnice</a>
-      <a href="#sluzby">Služby</a>
+      <div class="nav-group"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-apiaries">Včelnice</button><div class="nav-submenu" id="nav-apiaries" hidden><a href="#vcelnice">Včelnice Pavlínka</a><a href="#slovinsko">Včelnice BeeInHeaven</a></div></div>
+      <div class="nav-group"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-services">Služby</button><div class="nav-submenu" id="nav-services" hidden><a href="#soukromi-vcelari">Soukromí včelaři</a><a href="#firemni-zakaznici">Firemní zákazníci</a></div></div>
       <a href="#produkty">Produkty</a>
       <a href="#kontakty">Kontakty</a>
     </nav>
@@ -68,13 +68,13 @@
 
         <h2 id="sluzby-nadpis">Od prvního úlu<br> po celoroční péči</h2>
         <p class="services-intro">Chceme pomáhat jednotlivcům i firmám se zakládáním včelnic a s péčí o včelstva. Rádi převezmeme celkovou péči, jejímž výsledkem bude Váš vlastní med. Nebo Vám jen pomůžeme v začátcích a péči o včelstva budete postupně přebírat sami. Míru zapojení si můžete zvolit zcela podle svých představ a možností.</p>
-        <div class="service-audience"><h3>Soukromí včelaři</h3>
+        <div class="service-audience" id="soukromi-vcelari"><h3>Soukromí včelaři</h3>
         <div class="service-grid">
           <article><h4>Výběr stanoviště</h4><p>Probereme s vámi, kam úly umístit, jak zvolit správnou orientaci vzhledem ke světovým stranám a kde na pozemku najít místo, které nebude vlhké a zároveň poskytne úlům ochranu před poledním sluncem. Při výběru zohledníme také přístup k úlům a provoz v okolí.</p></article>
           <article><h4>Instalace úlů</h4><p>Vybereme, který druh úlu nejlépe vyhovuje zákazníkovi na základě jeho preferencí (váha, velikost, vzhled...) a nainstalujeme požadovaný počet úlů na vybrané stanoviště.</p></article>
           <article><h4>Péče o včelstva</h4><p>Po instalaci zajistíme následnou péči podle sezóny a potřeb včelstev, od pravidelných kontrol po přípravu na zimu.</p></article>
         </div></div>
-        <div class="service-audience"><h3>Firemní zákazníci</h3><p>Nabízíme firmám zbudování jejich vlastní včelnice i s následnou péčí o včelstva, výrobou dárkových balení vlastního medu a dalších produktů pro firemní zákazníky s logem Vaší firmy.</p></div>
+        <div class="service-audience" id="firemni-zakaznici"><h3>Firemní zákazníci</h3><p>Nabízíme firmám zbudování jejich vlastní včelnice i s následnou péčí o včelstva, výrobou dárkových balení vlastního medu a dalších produktů pro firemní zákazníky s logem Vaší firmy.</p></div>
       </div>
     </section>
 
