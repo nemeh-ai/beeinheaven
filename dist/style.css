@@ -6,9 +6,9 @@
 [hidden]{display:none!important}nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#935a16}.product{padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}.product:last-child{margin-bottom:0}.product p{margin:8px 0 0}.product strong{margin-left:24px;color:var(--ink)}main{min-height:55vh}
 .services{background:var(--paper);color:var(--ink)}.services .eyebrow,.services .step{color:#77501f}.services .service-grid article{border-color:var(--line)}.services .service-grid p{color:var(--muted)}
 .services-intro{max-width:72ch;margin:28px 0 0;font-size:clamp(1rem,1.7vw,1.19rem);color:var(--muted)}
-.apiary-photo{grid-column:1/-1;margin:0}.apiary-photo img{display:block;width:100%;height:auto;border-radius:8px}.apiary-photo img[src="vcelnice-svratecka-hornatina.jpg"]{max-width:760px;margin-inline:auto}
+.apiary-photo{grid-column:1/-1;margin:0}.apiary-photo img{display:block;width:100%;height:auto;border-radius:8px}.apiary-photo img[src$="vcelnice-svratecka-hornatina.jpg"]{max-width:760px;margin-inline:auto}
 .apiary-gallery{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.apiary-gallery figure{margin:0}.apiary-gallery img{display:block;width:100%;height:auto;border-radius:8px}.apiary-gallery figcaption{margin-top:12px;font-size:.9rem;color:var(--muted)}@media(max-width:740px){.apiary-gallery{grid-template-columns:1fr}}
-.apiary-photo img[src="vcely-pece-o-plod.jpg"]{max-width:760px;margin-inline:auto}.apiary-photo figcaption{max-width:760px;margin:12px auto 0;font-size:.9rem;color:var(--muted)}
+.apiary-photo img[src$="vcely-pece-o-plod.jpg"]{max-width:760px;margin-inline:auto}.apiary-photo figcaption{max-width:760px;margin:12px auto 0;font-size:.9rem;color:var(--muted)}
 .brand img{width:240px;height:auto;object-fit:contain;border-radius:0}@media(max-width:740px){.brand img{width:210px}}
 .service-audience{margin-top:44px}.service-audience>h3{font-size:2rem}.service-audience>p{max-width:72ch;color:var(--muted);font-size:clamp(1rem,1.7vw,1.19rem)}.service-audience .service-grid{margin-top:24px}.service-grid h4{font:400 1.75rem/1.04 Georgia,serif;letter-spacing:-.025em;margin:0}
 .brand img{mix-blend-mode:multiply}
